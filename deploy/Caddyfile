@@ -1,0 +1,13 @@
+{$DOMAIN} {
+	encode gzip zstd
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+	# Server-Sent Events need unbuffered proxying.
+	@sse path /api/events
+	reverse_proxy @sse app:4000 {
+		flush_interval -1
+	}
+	reverse_proxy app:4000
+}

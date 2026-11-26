@@ -1,0 +1,740 @@
+App.tsx:66  [tmpl BinaryExpression] {0}{1} · Peer Organ India
+components/AiAssist.tsx:191  [ConditionalExpression] Out now
+components/AiAssist.tsx:191  [tmpl ConditionalExpression] Runs out in {0} d
+components/AiAssist.tsx:193  [tmpl ReturnStatement] May run out by day {0}
+components/AiAssist.tsx:194  [tmpl ReturnStatement] Below minimum ({0})
+components/AiAssist.tsx:195  [tmpl ReturnStatement] Below minimum by day {0}
+components/AiAssist.tsx:196  [ReturnStatement] Falling
+components/AiAssist.tsx:198  [ConditionalExpression] Slowly falling
+components/AiAssist.tsx:198  [ConditionalExpression] Steady
+components/Assistant.tsx:33  [ArrayLiteralExpression] How do I pledge my organs?
+components/Assistant.tsx:33  [ArrayLiteralExpression] What is brainstem death?
+components/Assistant.tsx:33  [ArrayLiteralExpression] Can I choose who gets my organs?
+components/Assistant.tsx:33  [ArrayLiteralExpression] How are patients prioritised?
+components/Assistant.tsx:38  [ArrayLiteralExpression] What does my status mean?
+components/Assistant.tsx:38  [ArrayLiteralExpression] How will I know if there is news?
+components/Assistant.tsx:38  [ArrayLiteralExpression] Will donation affect funeral rites?
+components/Assistant.tsx:38  [ArrayLiteralExpression] How do I update my pledge?
+components/Assistant.tsx:43  [ArrayLiteralExpression] What should I do first today?
+components/Assistant.tsx:43  [ArrayLiteralExpression] Walk me through running an allocation
+components/Assistant.tsx:43  [ArrayLiteralExpression] How do I record brainstem death tests?
+components/Assistant.tsx:43  [ArrayLiteralExpression] Why might an offer be fast tracked?
+components/Assistant.tsx:50  [en:] Hi, I’m **Jeevan** — the Peer Organ India assistant. I can explain donation and transplantation, guide you aro
+components/brand.tsx:13  [KIDNEY:] M14 4c-5 0-9 4.2-9 10.5S8.6 28 14.5 28c3.4 0 5.5-2.2 5.5-5 0-2.1-1.7-3-1.7-5.2 0-2 1.8-3.1 1.8-5.6C20.1 7.6 18
+components/brand.tsx:14  [HEART:] M16 27.5S5 20.6 5 12.6A5.6 5.6 0 0 1 16 10a5.6 5.6 0 0 1 11 2.6c0 8-11 14.9-11 14.9z M13 6V3 M19 6.5V3
+components/brand.tsx:15  [LIVER:] M4 11.5C4 8 7.6 6 12 6.6c4 .6 7.2.3 10.6-.8C25.8 4.8 28 6.6 28 9.5c0 5.4-5.3 10.2-12.4 13.4C11 25 8.2 25.6 6.3
+components/brand.tsx:16  [LUNGS:] M16 4v10 M16 11l-3.5 3 M16 11l3.5 3 M11.5 9C7 9.5 4.5 15 4.5 21.5c0 3.6 1.8 5.5 4.2 5.5 2.6 0 4.3-1.8 4.3-5V11
+components/brand.tsx:17  [PANCREAS:] M4 18.5c0-3 2.6-5 6-5 3.2 0 5.3 1.4 8.4.6 3.4-.9 5.3-3.6 7.6-3.6 1.6 0 2 1.7 1 3.1-2.1 3-6.4 6.4-12.4 7.4C9.2 
+components/brand.tsx:18  [INTESTINE:] M9 5h14a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h14a3 3 0 0 1 0 6H9a3 3 0 0 0-3 3
+components/brand.tsx:19  [CORNEA:] M3 16s5-8 13-8 13 8 13 8-5 8-13 8S3 16 3 16z M16 11.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z M16 14.5a1.5 1.5 0 
+components/brand.tsx:20  [SKIN:] M5 9c4-3 18-3 22 0v14c-4 3-18 3-22 0z M9 13h.01 M14 17h.01 M20 13h.01 M23 18h.01
+components/brand.tsx:21  [HEART_VALVES:] M16 5a11 11 0 1 0 0 22 11 11 0 0 0 0-22z M16 5v11 M16 16l-9.5 5.5 M16 16l9.5 5.5
+components/brand.tsx:22  [BONE:] M9 7a3 3 0 1 0-2.6 4.4L20.6 25.6A3 3 0 1 0 25 23a3 3 0 1 0-2.4-4.6L13.6 9.4A3 3 0 0 0 9 7z
+components/brand.tsx:23  [HANDS:] M11 28v-6l-4-6.5c-.8-1.3 1-2.7 2.1-1.6L11 16V6.5a1.5 1.5 0 0 1 3 0V14 M14 13V4.5a1.5 1.5 0 0 1 3 0V13 M17 13V5
+components/brand.tsx:24  [UTERUS:] M16 8c-4 0-6 2.5-6 6s2 5.5 4 7v6h4v-6c2-1.5 4-3.5 4-7s-2-6-6-6z M10 14c-2 0-3.5-1-4.5-3S4 7 6 6.5 M22 14c2 0 3
+components/brand.tsx:25  [BLOOD_VESSELS:] M4 22c4 0 5-12 9-12s4 12 8 12 5-8 7-8 M4 16c3 0 4-6 7-6
+components/brand.tsx:26  [TENDONS:] M6 26 26 6 M9 27l-3-3 M23 9l3-3 M10 18c3 1 4 4 4 4 M14 14c3 1 4 4 4 4
+components/brand.tsx:27  [CARTILAGE:] M8 10c0-3 3-5 8-5s8 2 8 5v4c0 3-3 5-8 5s-8-2-8-5z M8 14c0 3 3 5 8 5s8-2 8-5 M16 19v8
+components/brand.tsx:28  [AMNIOTIC_MEMBRANE:] M16 4c6.6 0 12 5.4 12 12s-5.4 12-12 12S4 22.6 4 16 9.4 4 16 4z M16 9c3.9 0 7 3.1 7 7s-3.1 7-7 7
+components/brand.tsx:29  [BLOOD:] M16 4s-9 10-9 16a9 9 0 0 0 18 0c0-6-9-16-9-16z M12 20a4 4 0 0 0 4 4
+components/brand.tsx:52  [tmpl JsxExpression] rotate(-90 {0} {1})
+components/brand.tsx:96  [ArrayLiteralExpression] Retrieved · Coimbatore
+components/brand.tsx:96  [ArrayLiteralExpression] Green corridor · NH-544
+components/brand.tsx:96  [ArrayLiteralExpression] Received · Chennai
+components/CitizenLayout.tsx:21  [label:] Home
+components/CitizenLayout.tsx:22  [label:] Blood donation
+components/CitizenLayout.tsx:23  [label:] Profile
+components/DemoAccounts.tsx:15  [TRANSPLANT_COORDINATOR:] Runs allocation, answers offers, publishes patient updates
+components/DemoAccounts.tsx:16  [TRANSPLANT_SURGEON:] Accepts or declines organ offers, records transplants
+components/DemoAccounts.tsx:17  [ICU_PHYSICIAN:] Reports potential donors from the ICU
+components/DemoAccounts.tsx:18  [BRAIN_DEATH_BOARD:] Certifies brainstem death (Form 10)
+components/DemoAccounts.tsx:19  [HLA_LAB:] Records crossmatch results
+components/DemoAccounts.tsx:20  [LOGISTICS:] Plans transport, scans custody handoffs
+components/DemoAccounts.tsx:21  [HOSPITAL_ADMIN:] Manages staff, licence and emergency access reviews
+components/DemoAccounts.tsx:22  [BLOOD_BANK_OFFICER:] Collects, tests and issues blood; runs camps and donor appeals
+components/DemoAccounts.tsx:23  [SOTTO_OFFICER:] State control centre: approvals, flags, policy, exchange
+components/DemoAccounts.tsx:24  [AUTH_COMMITTEE:] Decides living-donation hearings
+components/DemoAccounts.tsx:25  [SYSTEM_ADMIN:] Platform administration and audit
+components/DemoAccounts.tsx:109  [ConditionalExpression] State authority (SOTTO)
+components/DemoAccounts.tsx:109  [BinaryExpression] Other
+components/Documents.tsx:17  [BindingElement] Documents
+components/Documents.tsx:35  [run()] Uploaded — awaiting verification by a second person
+components/Documents.tsx:45  [ConditionalExpression] Verified and signed
+components/Documents.tsx:45  [ConditionalExpression] Rejected
+components/ESign.tsx:14  [AADHAAR_ESIGN:] Aadhaar eSign
+components/ESign.tsx:15  [FORM_8:] Form 8 · family consent
+components/ESign.tsx:15  [FORM_10:] Form 10 · brain-stem death certificate
+components/ESign.tsx:26  [run()] Signed
+components/ESign.tsx:30  [run()] Declined; the coordinator has been told
+components/ESign.tsx:67  [ConditionalExpression] Signing link sent to the family by SMS
+components/ESign.tsx:67  [ConditionalExpression] Board members asked to sign
+components/ESign.tsx:103  [run()] A new link was sent; the old one no longer works
+components/ESign.tsx:105  [window.prompt()] Why cancel this signature request?
+components/ESign.tsx:105  [run()] Request cancelled
+components/Insights.tsx:8  [ArrayLiteralExpression] Potential benefits
+components/Insights.tsx:9  [ArrayLiteralExpression] Potential risks
+components/Insights.tsx:10  [ArrayLiteralExpression] Worth considering
+components/Insights.tsx:18  [BindingElement] Clinical insights for this pair
+components/landing/hospital.tsx:102  [ArrayLiteralExpression] Waiting time on dialysis
+components/landing/hospital.tsx:102  [ArrayLiteralExpression] HLA match (A B DR)
+components/landing/hospital.tsx:102  [ArrayLiteralExpression] Same district
+components/landing/hospital.tsx:102  [ArrayLiteralExpression] AI graft survival, capped
+components/landing/organ-journey/OrganJourney.tsx:16  [tmpl ArrowFunction] {0} 900w, {1} 1600w
+components/landing/organ-journey/OrganJourney.tsx:18  [heart:] Heart
+components/landing/organ-journey/OrganJourney.tsx:18  [kidney:] Kidney
+components/landing/organ-journey/OrganJourney.tsx:18  [liver:] Liver
+components/landing/organ-journey/OrganJourney.tsx:18  [lungs:] Lungs
+components/landing/organ-journey/OrganJourney.tsx:37  [title:] Six hours.
+components/landing/organ-journey/OrganJourney.tsx:46  [title:] Thirty six hours, and the longest line.
+components/landing/organ-journey/OrganJourney.tsx:55  [title:] Twelve hours. Sometimes two lives.
+components/landing/organ-journey/OrganJourney.tsx:63  [title:] Eight hours, matched by size.
+components/landing/organ-journey/OrganJourney.tsx:194  [tmpl set()] translate3d(0, {0}px, 0)
+components/landing/organ-journey/OrganJourney.tsx:209  [tmpl BinaryExpression] translate3d({0}px, {1}px, 0) translate(-50%, -50%)
+components/landing/organ-journey/OrganJourney.tsx:212  [tmpl BinaryExpression] translate3d({0}px, {1}px, 0) translate(-100%, -50%)
+components/landing/organ-journey/OrganJourney.tsx:214  [tmpl BinaryExpression] translate3d({0}px, {1}px, 0) translate(0, -50%)
+components/landing/organ-journey/OrganJourney.tsx:243  [tmpl set()] translate3d({0}px, {1}px, 0) scale({2})
+components/landing/organ-journey/particles-gl.ts:5  [VariableDeclaration] 
+attribute vec2 a_pos;
+attribute vec3 a_col;
+attribute float a_size;
+uniform vec2 u_res;
+uniform float u_dpr;
+
+components/landing/organ-journey/particles-gl.ts:18  [VariableDeclaration] 
+precision mediump float;
+varying vec3 v_col;
+uniform float u_alpha;
+void main() {
+  float d = length(gl_Point
+components/landing/organ-journey/particles-gl.ts:27  [VariableDeclaration] 
+precision mediump float;
+varying vec3 v_col;
+uniform float u_alpha;
+void main() { gl_FragColor = vec4(v_col *
+components/PublicLayout.tsx:9  [ArrayLiteralExpression] Platform
+components/PublicLayout.tsx:10  [ArrayLiteralExpression] How it works
+components/PublicLayout.tsx:12  [ArrayLiteralExpression] Blood
+components/PublicLayout.tsx:13  [ArrayLiteralExpression] Learn
+components/PublicLayout.tsx:14  [ArrayLiteralExpression] Transparency
+components/PublicLayout.tsx:71  [ArrayLiteralExpression] Pledge to donate
+components/PublicLayout.tsx:71  [ConditionalExpression] My account
+components/PublicLayout.tsx:71  [ConditionalExpression] Sign in
+components/StaffLayout.tsx:45  [ArrayLiteralExpression] Workspace
+components/StaffLayout.tsx:46  [label:] Dashboard
+components/StaffLayout.tsx:47  [label:] Organ offers
+components/StaffLayout.tsx:48  [label:] Donor cases
+components/StaffLayout.tsx:49  [label:] Waiting list
+components/StaffLayout.tsx:51  [label:] Patient & family updates
+components/StaffLayout.tsx:52  [label:] Approvals
+components/StaffLayout.tsx:54  [ArrayLiteralExpression] Living donation
+components/StaffLayout.tsx:55  [label:] Living donor pairs
+components/StaffLayout.tsx:56  [label:] Paired exchange
+components/StaffLayout.tsx:58  [ArrayLiteralExpression] Blood
+components/StaffLayout.tsx:59  [ConditionalExpression] Blood centre
+components/StaffLayout.tsx:59  [ConditionalExpression] Blood services
+components/StaffLayout.tsx:61  [ArrayLiteralExpression] Logistics
+components/StaffLayout.tsx:62  [label:] Live transport board
+components/StaffLayout.tsx:63  [label:] Chain of custody
+components/StaffLayout.tsx:65  [ArrayLiteralExpression] Governance
+components/StaffLayout.tsx:66  [label:] Analytics & equity
+components/StaffLayout.tsx:67  [label:] Gratitude letters
+components/StaffLayout.tsx:68  [label:] Hospitals
+components/StaffLayout.tsx:69  [label:] Team & access
+components/StaffLayout.tsx:70  [label:] Allocation policy
+components/StaffLayout.tsx:71  [label:] Integrity flags
+components/StaffLayout.tsx:72  [label:] Profile change requests
+components/StaffLayout.tsx:73  [label:] Emergency access
+components/StaffLayout.tsx:74  [label:] Audit log
+components/ui.tsx:98  [BindingElement] Loading…
+components/ui.tsx:235  [BindingElement] Confirm
+lib/api.ts:19  [tmpl BinaryExpression] Request failed ({0})
+lib/format.ts:3  [ArrayLiteralExpression] Oh+
+lib/format.ts:3  [ArrayLiteralExpression] Oh-
+lib/format.ts:4  [WHOLE_BLOOD:] Whole blood
+lib/format.ts:4  [PRBC:] Packed red cells
+lib/format.ts:4  [FFP:] Fresh frozen plasma
+lib/format.ts:4  [PLATELETS:] Random donor platelets
+lib/format.ts:4  [SDP:] Single donor platelets
+lib/format.ts:4  [CRYO:] Cryoprecipitate
+lib/format.ts:5  [g.startsWith()] Oh
+lib/format.ts:5  [tmpl ConditionalExpression] Bombay {0}
+lib/format.ts:43  [ArrayLiteralExpression] Brain-stem death tests
+lib/format.ts:44  [ArrayLiteralExpression] Family consent
+lib/format.ts:45  [ArrayLiteralExpression] Work-up
+lib/format.ts:46  [ArrayLiteralExpression] Allocation
+lib/format.ts:47  [ArrayLiteralExpression] Retrieval & transport
+lib/format.ts:48  [ArrayLiteralExpression] Closed
+lib/format.ts:52  [SYSTEM_ADMIN:] Platform admin
+lib/format.ts:54  [HOSPITAL_ADMIN:] Hospital admin
+lib/format.ts:55  [TRANSPLANT_COORDINATOR:] Transplant coordinator
+lib/format.ts:56  [TRANSPLANT_SURGEON:] Transplant surgeon
+lib/format.ts:58  [BRAIN_DEATH_BOARD:] Brain-death board
+lib/format.ts:60  [AUTH_COMMITTEE:] Authorisation committee
+lib/format.ts:61  [LOGISTICS:] Logistics
+lib/format.ts:62  [BLOOD_BANK_OFFICER:] Blood centre officer
+lib/format.ts:63  [CITIZEN:] Citizen
+lib/live.tsx:46  [BinaryExpression] Notification
+pages/blood/BloodCitizen.tsx:24  [run()] You are registered as a blood donor
+pages/blood/BloodCitizen.tsx:88  [run()] Thank you. The blood centre has been told.
+pages/blood/BloodCitizen.tsx:103  [run()] Appointment cancelled
+pages/blood/BloodCitizen.tsx:112  [run()] Slot booked. See you there.
+pages/blood/BloodOps.tsx:11  [IRRADIATED:] Irradiated
+pages/blood/BloodOps.tsx:11  [LEUKOREDUCED:] Leukoreduced
+pages/blood/BloodOps.tsx:48  [box()] Anti-A
+pages/blood/BloodOps.tsx:48  [box()] Anti-B
+pages/blood/BloodOps.tsx:48  [box()] Anti-D (Rh)
+pages/blood/BloodOps.tsx:49  [box()] O cells (anti-H, Bombay)
+pages/blood/BloodOps.tsx:125  [run()] Transfusion recorded
+pages/blood/BloodOps.tsx:142  [vitals()] Vital signs before starting
+pages/blood/BloodOps.tsx:143  [vitals()] Vital signs at the end
+pages/blood/BloodOps.tsx:226  [run()] Reading recorded
+pages/blood/BloodOps.tsx:261  [run()] Request sent to the other centre
+pages/blood/BloodOps.tsx:274  [window.prompt()] Reason for declining
+pages/blood/BloodOps.tsx:275  [run()] Units added to your stock
+pages/blood/BloodOps.tsx:275  [window.confirm()] Discard all units in this transfer because the cold chain was broken?
+pages/blood/BloodOps.tsx:275  [run()] Units discarded
+pages/blood/BloodOps.tsx:293  [run()] Units dispatched
+pages/blood/BloodOps.tsx:364  [window.prompt()] Summary of actions taken (at least 10 characters)
+pages/blood/BloodOps.tsx:364  [run()] Lookback closed
+pages/blood/BloodOps.tsx:371  [window.prompt()] Follow up done (for example: recipient counselled and tested, result, next test date)
+pages/blood/BloodOps.tsx:371  [run()] Follow up recorded
+pages/blood/BloodOps.tsx:405  [window.prompt()] Pre-transfusion Hb (g/dL), optional
+pages/blood/BloodOps.tsx:405  [run()] Request sent to the blood centre
+pages/blood/BloodOps.tsx:412  [run()] Patient enrolled
+pages/blood/BloodOps.tsx:463  [run()] Stock published to e-RaktKosh
+pages/blood/BloodOps.tsx:481  [window.prompt()] Licence number
+pages/blood/BloodOps.tsx:481  [window.prompt()] Valid until (YYYY-MM-DD)
+pages/blood/BloodOps.tsx:481  [run()] Licence updated
+pages/blood/BloodPublic.tsx:67  [BinaryExpression] Blood availability and donation · Peer Organ India
+pages/blood/BloodPublic.tsx:69  [ArrayLiteralExpression] Chennai
+pages/blood/BloodPublic.tsx:69  [ArrayLiteralExpression] Coimbatore
+pages/blood/BloodPublic.tsx:69  [ArrayLiteralExpression] Madurai
+pages/blood/BloodPublic.tsx:69  [ArrayLiteralExpression] Vellore
+pages/blood/BloodStaff.tsx:24  [ArrayLiteralExpression] Dashboard
+pages/blood/BloodStaff.tsx:25  [ArrayLiteralExpression] Collect & test
+pages/blood/BloodStaff.tsx:26  [ArrayLiteralExpression] Inventory
+pages/blood/BloodStaff.tsx:27  [ConditionalExpression] Blood requests
+pages/blood/BloodStaff.tsx:27  [ConditionalExpression] Hospital requests
+pages/blood/BloodStaff.tsx:28  [ArrayLiteralExpression] Transfusions
+pages/blood/BloodStaff.tsx:29  [ArrayLiteralExpression] Regular patients
+pages/blood/BloodStaff.tsx:30  [ArrayLiteralExpression] Transfers
+pages/blood/BloodStaff.tsx:30  [ArrayLiteralExpression] Storage
+pages/blood/BloodStaff.tsx:30  [ArrayLiteralExpression] Quality control
+pages/blood/BloodStaff.tsx:31  [ArrayLiteralExpression] Lookback
+pages/blood/BloodStaff.tsx:32  [ArrayLiteralExpression] Camps
+pages/blood/BloodStaff.tsx:32  [ArrayLiteralExpression] Appeals
+pages/blood/BloodStaff.tsx:33  [ArrayLiteralExpression] Reactions
+pages/blood/BloodStaff.tsx:34  [ArrayLiteralExpression] Reports
+pages/blood/BloodStaff.tsx:79  [ArrayLiteralExpression] more QC tests needed this month
+pages/blood/BloodStaff.tsx:172  [run()] Donation recorded with an ISBT 128 number and held in quarantine until tested and grouped
+pages/blood/BloodStaff.tsx:236  [run()] Separated into red cells, plasma and platelets
+pages/blood/BloodStaff.tsx:258  [ConditionalExpression] Units discarded, donor confidentially deferred, lookback started
+pages/blood/BloodStaff.tsx:258  [ConditionalExpression] Infection tests recorded
+pages/blood/BloodStaff.tsx:304  [run()] Irradiated; expiry updated
+pages/blood/BloodStaff.tsx:305  [run()] Leukoreduced
+pages/blood/BloodStaff.tsx:306  [window.prompt()] Reason for discarding this unit (for example: bag leak, haemolysis, clots)
+pages/blood/BloodStaff.tsx:306  [run()] Unit discarded
+pages/blood/BloodStaff.tsx:346  [window.confirm()] Is the crossmatch on the patient sample COMPATIBLE?
+
+OK = compatible. Cancel = incompatible (the hospital is t
+pages/blood/BloodStaff.tsx:346  [window.prompt()] What was found (for example: anti-K detected)
+pages/blood/BloodStaff.tsx:346  [ConditionalExpression] Crossmatch compatible
+pages/blood/BloodStaff.tsx:346  [ConditionalExpression] Hospital alerted to stop the transfusion
+pages/blood/BloodStaff.tsx:350  [ConditionalExpression] Reason for rejecting
+pages/blood/BloodStaff.tsx:350  [ConditionalExpression] Reason for cancelling
+pages/blood/BloodStaff.tsx:377  [tmpl ConditionalExpression] {0} unit(s) released uncrossmatched; complete the crossmatch now
+pages/blood/BloodStaff.tsx:377  [tmpl ConditionalExpression] {0} unit(s) issued
+pages/blood/BloodStaff.tsx:409  [run()] Request sent to blood centres
+pages/blood/BloodStaff.tsx:435  [run()] Camp scheduled and listed publicly
+pages/blood/BloodStaff.tsx:448  [run()] Camp cancelled; booked donors were released
+pages/blood/BloodStaff.tsx:497  [run()] Appeal closed
+pages/blood/BloodStaff.tsx:522  [run()] Reaction reported
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Hindu
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Muslim
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Christian
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Sikh
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Jain
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Buddhist
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Parsi
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Other
+pages/citizen/CitizenHome.tsx:18  [ArrayLiteralExpression] Prefer not to say
+pages/citizen/CitizenHome.tsx:42  [BindingElement] Your transplant hospital
+pages/citizen/CitizenHome.tsx:95  [run()] Identity verified
+pages/citizen/CitizenHome.tsx:126  [tmpl VariableDeclaration] I have pledged to donate my organs (pledge {0}). If something happens to me, please honour my wish and say yes
+pages/citizen/CitizenHome.tsx:175  [run()] Pledge saved. Thank you.
+pages/citizen/CitizenHome.tsx:179  [label:] Pledge registered
+pages/citizen/CitizenHome.tsx:180  [label:] Family informed
+pages/citizen/CitizenHome.tsx:181  [label:] Family consent at the time
+pages/citizen/CitizenHome.tsx:181  [note:] Form 8
+pages/citizen/CitizenHome.tsx:182  [label:] Your gift
+pages/citizen/CitizenHome.tsx:239  [run()] Pledge revoked
+pages/citizen/CitizenHome.tsx:278  [run()] Letter submitted for review
+pages/citizen/CitizenHome.tsx:356  [ConditionalExpression] Good morning
+pages/citizen/CitizenHome.tsx:356  [ConditionalExpression] Good afternoon
+pages/citizen/CitizenHome.tsx:356  [ConditionalExpression] Good evening
+pages/citizen/CitizenHome.tsx:365  [tmpl ConditionalExpression] Waiting for a {0}
+pages/citizen/CitizenHome.tsx:366  [tmpl text:] Living donation: {0}
+pages/citizen/CitizenHome.tsx:367  [text:] Your family’s gift
+pages/citizen/CitizenHome.tsx:369  [text:] Organ pledge active
+pages/citizen/CitizenHome.tsx:370  [text:] No organ pledge yet
+pages/citizen/CitizenHome.tsx:373  [tmpl text:] {0} donor · {1}
+pages/citizen/CitizenHome.tsx:373  [b.donor.bloodGroup.replace()] Bombay 
+pages/citizen/CitizenHome.tsx:374  [text:] Not a blood donor yet
+pages/citizen/CitizenHome.tsx:410  [tmpl label:] My {0} journey
+pages/citizen/CitizenHome.tsx:411  [label:] My living donation
+pages/citizen/CitizenHome.tsx:412  [label:] Our family’s gift
+pages/citizen/CitizenHome.tsx:413  [ConditionalExpression] My donor card
+pages/citizen/CitizenHome.tsx:413  [ConditionalExpression] Pledge to donate
+pages/citizen/CitizenHome.tsx:414  [label:] Blood donation
+pages/citizen/CitizenHome.tsx:415  [label:] Profile
+pages/citizen/ProfileTab.tsx:17  [M:] Male
+pages/citizen/ProfileTab.tsx:17  [F:] Female
+pages/citizen/ProfileTab.tsx:17  [O:] Other
+pages/citizen/ProfileTab.tsx:26  [run()] Code sent to the new number
+pages/citizen/ProfileTab.tsx:30  [run()] Request sent to the State authority
+pages/citizen/ProfileTab.tsx:65  [run()] Aadhaar verified and locked
+pages/citizen/ProfileTab.tsx:104  [run()] Profile saved
+pages/citizen/ProfileTab.tsx:115  [row()] Name
+pages/citizen/ProfileTab.tsx:116  [row()] Date of birth
+pages/citizen/ProfileTab.tsx:117  [row()] Sex
+pages/citizen/ProfileTab.tsx:118  [row()] Mobile number
+pages/citizen/ProfileTab.tsx:160  [run()] Request cancelled
+pages/public/HospitalApply.tsx:12  [adminDesignation:] Medical Superintendent
+pages/public/HospitalApply.tsx:65  [JSXText] &nbsp;
+pages/public/InviteAccept.tsx:24  [setError()] Passwords do not match
+pages/public/Landing.tsx:18  [title:] Offers answered in minutes
+pages/public/Landing.tsx:18  [text:] Each offer reaches your coordinator and surgeon in the app and by SMS with a timer: 20 minutes for a heart, 45
+pages/public/Landing.tsx:19  [title:] Rankings you can defend
+pages/public/Landing.tsx:19  [text:] Every allocation shows the points behind each patient under the published state policy, with the policy versio
+pages/public/Landing.tsx:20  [title:] No organ lost to logistics
+pages/public/Landing.tsx:20  [text:] A viability clock on every organ, a transport planner for road, green corridor, air and rail, QR custody scans
+pages/public/Landing.tsx:21  [title:] Paperwork done once
+pages/public/Landing.tsx:21  [text:] Form 7, 8 and 10 checklists, documents fingerprinted and verified by a second person, and one case room shared
+pages/public/Landing.tsx:22  [title:] Clinical insight on every offer
+pages/public/Landing.tsx:22  [text:] A graft survival estimate with its reasons, plus an AI review of strengths, risks and questions to check. It a
+pages/public/Landing.tsx:26  [title:] Apply with your registrations
+pages/public/Landing.tsx:26  [text:] Submit your Health Facility Registry ID, THOTA registration, location and the organs you are licensed for. It 
+pages/public/Landing.tsx:27  [title:] The State verifies, you invite your team
+pages/public/Landing.tsx:27  [text:] Your SOTTO checks the registrations and invites your administrator, who adds ICU doctors, coordinators, surgeo
+pages/public/Landing.tsx:28  [title:] Go live on the state network
+pages/public/Landing.tsx:28  [text:] Report potential donors from the ICU, list patients, answer offers and track every organ until transplant. Pra
+pages/public/Landing.tsx:32  [title:] Two person rule
+pages/public/Landing.tsx:32  [text:] Discarding an organ, overriding a ranking or changing policy needs a second authorised officer.
+pages/public/Landing.tsx:33  [title:] Tamper evident audit
+pages/public/Landing.tsx:33  [text:] Every action is written to a hash chained log that any SOTTO officer can verify in one click.
+pages/public/Landing.tsx:34  [title:] Hospital data isolation
+pages/public/Landing.tsx:34  [text:] You see only your own patients. Emergency access to another record is time limited, alerted and reviewed.
+pages/public/Landing.tsx:35  [title:] Trafficking checks
+pages/public/Landing.tsx:35  [text:] Repeat donors, unrelated pairs and shared contact numbers are flagged before any committee approval.
+pages/public/Landing.tsx:36  [title:] Faith respected, never used to rank
+pages/public/Landing.tsx:36  [text:] Families can ask for a counsellor of their faith and timing for last rites. None of it is visible to allocatio
+pages/public/Landing.tsx:37  [title:] Families told only what you approve
+pages/public/Landing.tsx:37  [text:] Patients and donor families see updates that your coordinator publishes, never donor identities or rankings.
+pages/public/Landing.tsx:41  [ArrayLiteralExpression] Which hospitals can join?
+pages/public/Landing.tsx:41  [ArrayLiteralExpression] Any hospital in the state registered under THOTA as a transplant centre or a retrieval centre, with a Health F
+pages/public/Landing.tsx:42  [ArrayLiteralExpression] What do we need to apply?
+pages/public/Landing.tsx:42  [ArrayLiteralExpression] Your HFR ID, THOTA registration number and its validity date, your location, the organs you are licensed to tr
+pages/public/Landing.tsx:43  [ArrayLiteralExpression] Does it replace our hospital information system?
+pages/public/Landing.tsx:43  [ArrayLiteralExpression] No. Peer Organ India handles donation, allocation, transport and follow up. Your HIS stays as it is, and the p
+pages/public/Landing.tsx:44  [ArrayLiteralExpression] Who decides which patient gets an organ?
+pages/public/Landing.tsx:44  [ArrayLiteralExpression] The published state allocation policy. Medical rules decide eligibility, then policy points rank patients, and
+pages/public/Landing.tsx:45  [ArrayLiteralExpression] Where is our data stored and who can see it?
+pages/public/Landing.tsx:45  [ArrayLiteralExpression] In India. Each hospital sees only its own patients. During an offer, partner hospitals see the clinical donor 
+pages/public/Landing.tsx:46  [ArrayLiteralExpression] What happens if the internet goes down during a retrieval?
+pages/public/Landing.tsx:46  [ArrayLiteralExpression] Keep your existing phone procedure as a fallback. Anything entered afterwards is timestamped and audited, and 
+pages/public/Landing.tsx:47  [ArrayLiteralExpression] How do we train our staff?
+pages/public/Landing.tsx:47  [ArrayLiteralExpression] Each role has its own short workflow and its own dashboard. A sandbox with demo accounts for every role lets y
+pages/public/Landing.tsx:48  [ArrayLiteralExpression] Does it cost anything to apply, and can we leave?
+pages/public/Landing.tsx:48  [ArrayLiteralExpression] Applying is free and there is no charge built into the platform. Your administrator can disable any account at
+pages/public/Landing.tsx:86  [BinaryExpression] Peer Organ India · Organ allocation and transplant coordination for hospitals
+pages/public/Landing.tsx:98  ['@type':] Question
+pages/public/Landing.tsx:98  ['@type':] Answer
+pages/public/Landing.tsx:114  [ArrayLiteralExpression] Offers passed between coordinators by phone, often at night
+pages/public/Landing.tsx:114  [ArrayLiteralExpression] Spreadsheets and paper forms that each hospital keeps separately
+pages/public/Landing.tsx:114  [ArrayLiteralExpression] No shared clock for how long each organ stays viable
+pages/public/Landing.tsx:114  [ArrayLiteralExpression] Rankings and declines that are hard to explain later
+pages/public/Landing.tsx:122  [ArrayLiteralExpression] Timed offers sent to the right surgeon, moving on by themselves
+pages/public/Landing.tsx:122  [ArrayLiteralExpression] One case record with checklists and signed documents
+pages/public/Landing.tsx:122  [ArrayLiteralExpression] A viability clock on every organ, from cross clamp to theatre
+pages/public/Landing.tsx:122  [ArrayLiteralExpression] Every decision explained, versioned and recorded
+pages/public/Landing.tsx:160  [ArrayLiteralExpression] Every organ has a clock.
+pages/public/Landing.tsx:160  [ArrayLiteralExpression] Every patient has a place in line.
+pages/public/Landing.tsx:160  [ArrayLiteralExpression] We protect both.
+pages/public/Landing.tsx:191  [ArrayLiteralExpression] THOTA 1994 and Rules 2014
+pages/public/Landing.tsx:191  [ArrayLiteralExpression] NOTTO allocation principles
+pages/public/Landing.tsx:191  [ArrayLiteralExpression] ABDM: ABHA, HPR and HFR
+pages/public/Landing.tsx:191  [ArrayLiteralExpression] DPDP Act 2023
+pages/public/Landing.tsx:191  [ArrayLiteralExpression] FHIR ready data model
+pages/public/Landing.tsx:225  [ArrayLiteralExpression] Free to apply
+pages/public/Landing.tsx:225  [ArrayLiteralExpression] Keep your hospital information system
+pages/public/Landing.tsx:225  [ArrayLiteralExpression] Your administrator controls every account
+pages/public/Landing.tsx:225  [ArrayLiteralExpression] Practise in the sandbox before go live
+pages/public/Learn.tsx:6  [ArrayLiteralExpression] What is brainstem death?
+pages/public/Learn.tsx:6  [ArrayLiteralExpression] Brainstem death is the irreversible loss of all brainstem function. The heart may still beat with a ventilator
+pages/public/Learn.tsx:7  [ArrayLiteralExpression] Who decides on donation after death?
+pages/public/Learn.tsx:7  [ArrayLiteralExpression] Even if you have pledged, doctors will speak with the person lawfully in possession of your body — usually you
+pages/public/Learn.tsx:8  [ArrayLiteralExpression] Can I choose who receives my organs?
+pages/public/Learn.tsx:8  [ArrayLiteralExpression] For donation after death, no. Organs are allocated by a published state policy using medical criteria only — u
+pages/public/Learn.tsx:9  [ArrayLiteralExpression] Will donation affect funeral rites?
+pages/public/Learn.tsx:9  [ArrayLiteralExpression] No. Retrieval is a careful surgical procedure and the body is returned with dignity. Coordinators plan around 
+pages/public/Learn.tsx:10  [ArrayLiteralExpression] Is any payment involved?
+pages/public/Learn.tsx:10  [ArrayLiteralExpression] Never. Buying or selling organs is a criminal offence under the Transplantation of Human Organs and Tissues Ac
+pages/public/Learn.tsx:11  [ArrayLiteralExpression] Can I change my mind?
+pages/public/Learn.tsx:11  [ArrayLiteralExpression] Yes. You can update or revoke your pledge at any time from your account.
+pages/public/Learn.tsx:15  [ArrayLiteralExpression] Hinduism
+pages/public/Learn.tsx:15  [ArrayLiteralExpression] Many teachers describe organ donation as daana — selfless giving that helps another continue their life. Crema
+pages/public/Learn.tsx:16  [ArrayLiteralExpression] Islam
+pages/public/Learn.tsx:16  [ArrayLiteralExpression] Many Islamic scholars and councils have endorsed donation to save life (based on the principle that saving one
+pages/public/Learn.tsx:17  [ArrayLiteralExpression] Christianity
+pages/public/Learn.tsx:17  [ArrayLiteralExpression] Major churches regard donation as an act of love and charity, consistent with Christian teaching.
+pages/public/Learn.tsx:18  [ArrayLiteralExpression] Sikhism
+pages/public/Learn.tsx:18  [ArrayLiteralExpression] Sewa — selfless service — is central to Sikh teaching; donation is widely seen as an expression of it.
+pages/public/Learn.tsx:19  [ArrayLiteralExpression] Jainism & Buddhism
+pages/public/Learn.tsx:19  [ArrayLiteralExpression] Compassion and the relief of suffering underpin both traditions; many followers choose donation, especially of
+pages/public/Legal.tsx:12  [BinaryExpression] Privacy policy · Peer Organ India
+pages/public/Legal.tsx:48  [BinaryExpression] Terms of use · Peer Organ India
+pages/public/Legal.tsx:76  [BinaryExpression] Page not found · Peer Organ India
+pages/public/SignIn.tsx:13  [label:] Citizen
+pages/public/SignIn.tsx:13  [sub:] Donors, families, patients and blood donors. Mobile and OTP.
+pages/public/SignIn.tsx:14  [label:] Authority
+pages/public/SignIn.tsx:14  [sub:] Hospital, blood centre and State staff. Work email and 2-step code.
+pages/public/SignPage.tsx:41  [BinaryExpression] Sign the consent form · Peer Organ India
+pages/public/Transparency.tsx:17  [ArrayLiteralExpression] Active pledges
+pages/public/Transparency.tsx:17  [ArrayLiteralExpression] Patients waiting
+pages/public/Transparency.tsx:17  [ArrayLiteralExpression] Deceased donors (consented)
+pages/public/Transparency.tsx:17  [ArrayLiteralExpression] Transplants coordinated
+pages/public/Transparency.tsx:49  [ArrayLiteralExpression] Hard medical rules
+pages/public/Transparency.tsx:49  [ArrayLiteralExpression] Blood-group compatibility, negative virtual crossmatch, size match, infection safety consent, and whether the 
+pages/public/Transparency.tsx:50  [ArrayLiteralExpression] Priority points
+pages/public/Transparency.tsx:50  [ArrayLiteralExpression] Medical urgency (e.g. MELD for liver), time waiting or on dialysis, HLA match for kidneys, highly sensitised p
+pages/public/Transparency.tsx:51  [ArrayLiteralExpression] Predicted one year graft survival adds at most a few points and can be switched off by the State. Every predic
+pages/staff/clinical/CaseDetail.tsx:58  [ArrayLiteralExpression] Overview
+pages/staff/clinical/CaseDetail.tsx:58  [ArrayLiteralExpression] Brainstem death
+pages/staff/clinical/CaseDetail.tsx:58  [ArrayLiteralExpression] Consent
+pages/staff/clinical/CaseDetail.tsx:58  [tmpl ArrayLiteralExpression] Organs ({0})
+pages/staff/clinical/CaseDetail.tsx:58  [ArrayLiteralExpression] Documents
+pages/staff/clinical/CaseDetail.tsx:58  [ArrayLiteralExpression] Case room
+pages/staff/clinical/CaseDetail.tsx:58  [ArrayLiteralExpression] Timeline
+pages/staff/clinical/CaseDetail.tsx:59  [ArrayLiteralExpression] Clinical summary
+pages/staff/clinical/CaseDetail.tsx:59  [ArrayLiteralExpression] Your offers
+pages/staff/clinical/CaseDetail.tsx:59  [ArrayLiteralExpression] Case room
+pages/staff/clinical/CaseDetail.tsx:62  [run()] Case closed
+pages/staff/clinical/CaseDetail.tsx:69  [run()] Cross clamp recorded — viability clocks started
+pages/staff/clinical/CaseDetail.tsx:104  [run()] Case moved to allocation
+pages/staff/clinical/CaseDetail.tsx:160  [ArrayLiteralExpression] Name
+pages/staff/clinical/CaseDetail.tsx:160  [ArrayLiteralExpression] Hospital ref
+pages/staff/clinical/CaseDetail.tsx:161  [ArrayLiteralExpression] Age / sex
+pages/staff/clinical/CaseDetail.tsx:161  [tmpl ArrayLiteralExpression] {0} / {1}
+pages/staff/clinical/CaseDetail.tsx:162  [ArrayLiteralExpression] Blood group
+pages/staff/clinical/CaseDetail.tsx:163  [ArrayLiteralExpression] Height / weight
+pages/staff/clinical/CaseDetail.tsx:163  [tmpl ArrayLiteralExpression] {0} cm / {1} kg
+pages/staff/clinical/CaseDetail.tsx:164  [ArrayLiteralExpression] Cause of death
+pages/staff/clinical/CaseDetail.tsx:167  [ArrayLiteralExpression] Virology
+pages/staff/clinical/CaseDetail.tsx:168  [ArrayLiteralExpression] Labs
+pages/staff/clinical/CaseDetail.tsx:169  [ArrayLiteralExpression] Comorbidities
+pages/staff/clinical/CaseDetail.tsx:169  [BinaryExpression] None recorded
+pages/staff/clinical/CaseDetail.tsx:170  [ArrayLiteralExpression] Medicolegal
+pages/staff/clinical/CaseDetail.tsx:170  [ConditionalExpression] No
+pages/staff/clinical/CaseDetail.tsx:183  [ArrayLiteralExpression] Decision
+pages/staff/clinical/CaseDetail.tsx:183  [ArrayLiteralExpression] Consenter
+pages/staff/clinical/CaseDetail.tsx:183  [ArrayLiteralExpression] Organs
+pages/staff/clinical/CaseDetail.tsx:183  [ArrayLiteralExpression] Counsellor
+pages/staff/clinical/CaseDetail.tsx:183  [ArrayLiteralExpression] Recorded
+pages/staff/clinical/CaseDetail.tsx:183  [ArrayLiteralExpression] Linked pledge
+pages/staff/clinical/CaseDetail.tsx:183  [ConditionalExpression] Yes
+pages/staff/clinical/CaseDetail.tsx:183  [ConditionalExpression] No
+pages/staff/clinical/CaseDetail.tsx:231  [run()] Clinical data saved
+pages/staff/clinical/CaseDetail.tsx:252  [vsel()] Anti-HBc
+pages/staff/clinical/CaseDetail.tsx:280  [ArrayLiteralExpression] Preconditions met (known cause, no reversible causes: sedation, hypothermia, metabolic)
+pages/staff/clinical/CaseDetail.tsx:281  [ArrayLiteralExpression] Pupils fixed and nonreactive to light
+pages/staff/clinical/CaseDetail.tsx:282  [ArrayLiteralExpression] Corneal reflexes absent
+pages/staff/clinical/CaseDetail.tsx:283  [ArrayLiteralExpression] Oculo-cephalic (doll's eye) reflex absent
+pages/staff/clinical/CaseDetail.tsx:284  [ArrayLiteralExpression] Vestibulo-ocular (cold caloric) reflex absent
+pages/staff/clinical/CaseDetail.tsx:285  [ArrayLiteralExpression] Gag and cough reflexes absent
+pages/staff/clinical/CaseDetail.tsx:286  [ArrayLiteralExpression] No motor response in cranial nerve distribution
+pages/staff/clinical/CaseDetail.tsx:287  [ArrayLiteralExpression] Apnoea test positive (no respiratory effort at target PaCO₂)
+pages/staff/clinical/CaseDetail.tsx:290  [ArrayLiteralExpression] RMP in charge of the hospital
+pages/staff/clinical/CaseDetail.tsx:291  [ArrayLiteralExpression] RMP nominated from the approved panel
+pages/staff/clinical/CaseDetail.tsx:292  [ArrayLiteralExpression] Neurologist / neurosurgeon (or nominated specialist)
+pages/staff/clinical/CaseDetail.tsx:293  [ArrayLiteralExpression] Treating doctor
+pages/staff/clinical/CaseDetail.tsx:337  [run()] Brainstem death testing started
+pages/staff/clinical/CaseDetail.tsx:410  [ArrayLiteralExpression] Decision
+pages/staff/clinical/CaseDetail.tsx:410  [ArrayLiteralExpression] Consenter
+pages/staff/clinical/CaseDetail.tsx:410  [ArrayLiteralExpression] Organs consented
+pages/staff/clinical/CaseDetail.tsx:410  [ArrayLiteralExpression] Counsellor
+pages/staff/clinical/CaseDetail.tsx:410  [ArrayLiteralExpression] Refusal reason
+pages/staff/clinical/CaseDetail.tsx:410  [ArrayLiteralExpression] Recorded
+pages/staff/clinical/CaseDetail.tsx:439  [ConditionalExpression] Consent recorded — proceed to donor workup
+pages/staff/clinical/CaseDetail.tsx:439  [ConditionalExpression] Refusal recorded; case will not proceed
+pages/staff/clinical/CaseOrgans.tsx:18  [waiting:] Waiting time
+pages/staff/clinical/CaseOrgans.tsx:18  [urgency:] Urgency
+pages/staff/clinical/CaseOrgans.tsx:18  [sensitisation:] Sensitisation
+pages/staff/clinical/CaseOrgans.tsx:18  [paediatric:] Paediatric
+pages/staff/clinical/CaseOrgans.tsx:18  [ageMatch:] Age match
+pages/staff/clinical/CaseOrgans.tsx:19  [priorLivingDonor:] Prior living donor
+pages/staff/clinical/CaseOrgans.tsx:19  [sameHospital:] Same hospital
+pages/staff/clinical/CaseOrgans.tsx:19  [sameDistrict:] Same district
+pages/staff/clinical/CaseOrgans.tsx:19  [aiGraftSurvival:] AI graft survival
+pages/staff/clinical/CaseOrgans.tsx:97  [run()] Allocation run complete — offers dispatched
+pages/staff/clinical/CaseOrgans.tsx:105  [run()] Discard requested — a second person must approve it
+pages/staff/clinical/CaseOrgans.tsx:118  [run()] Override requested — needs a second SOTTO officer
+pages/staff/clinical/CaseOrgans.tsx:271  [run()] Organs listed
+pages/staff/clinical/CompatChecker.tsx:34  [ArrayLiteralExpression] Manual check
+pages/staff/clinical/CompatChecker.tsx:34  [ArrayLiteralExpression] Real donor organ × patient
+pages/staff/clinical/CompatChecker.tsx:50  [causeOfDeath:] Trauma
+pages/staff/clinical/NewCase.tsx:49  [run()] Potential donor reported — coordinators and the brainstem death board have been alerted
+pages/staff/clinical/OfferDetail.tsx:40  [ConditionalExpression] Offer accepted — donor hospital notified
+pages/staff/clinical/OfferDetail.tsx:40  [ConditionalExpression] Offer declined — next candidate notified
+pages/staff/clinical/OfferDetail.tsx:48  [run()] Crossmatch recorded
+pages/staff/clinical/OfferDetail.tsx:92  [ArrayLiteralExpression] Age / sex
+pages/staff/clinical/OfferDetail.tsx:92  [tmpl ArrayLiteralExpression] {0} / {1}
+pages/staff/clinical/OfferDetail.tsx:93  [ArrayLiteralExpression] Blood group
+pages/staff/clinical/OfferDetail.tsx:94  [ArrayLiteralExpression] Height / weight
+pages/staff/clinical/OfferDetail.tsx:94  [tmpl ArrayLiteralExpression] {0} cm / {1} kg
+pages/staff/clinical/OfferDetail.tsx:95  [ArrayLiteralExpression] Cause of death
+pages/staff/clinical/OfferDetail.tsx:97  [ArrayLiteralExpression] Virology
+pages/staff/clinical/OfferDetail.tsx:98  [ArrayLiteralExpression] Labs
+pages/staff/clinical/OfferDetail.tsx:99  [ArrayLiteralExpression] Comorbidities
+pages/staff/clinical/OfferDetail.tsx:99  [BinaryExpression] None recorded
+pages/staff/clinical/OfferDetail.tsx:100  [ArrayLiteralExpression] Organ assessment
+pages/staff/clinical/OfferDetail.tsx:101  [ArrayLiteralExpression] Nonutilisation risk
+pages/staff/clinical/OfferDetail.tsx:108  [ArrayLiteralExpression] Registry ID
+pages/staff/clinical/OfferDetail.tsx:109  [ArrayLiteralExpression] Name
+pages/staff/clinical/OfferDetail.tsx:110  [ArrayLiteralExpression] Age
+pages/staff/clinical/OfferDetail.tsx:111  [ArrayLiteralExpression] Blood group
+pages/staff/clinical/OfferDetail.tsx:112  [ArrayLiteralExpression] Weight
+pages/staff/clinical/OfferDetail.tsx:183  [ArrayLiteralExpression] Status
+pages/staff/clinical/OfferDetail.tsx:183  [ArrayLiteralExpression] Method
+pages/staff/clinical/OfferDetail.tsx:183  [ArrayLiteralExpression] Recorded
+pages/staff/clinical/OfferDetail.tsx:183  [ArrayLiteralExpression] Note
+pages/staff/clinical/RecipientDetail.tsx:33  [run()] Status updated
+pages/staff/clinical/RecipientDetail.tsx:44  [run()] Follow up recorded
+pages/staff/clinical/RecipientDetail.tsx:72  [ArrayLiteralExpression] Organ
+pages/staff/clinical/RecipientDetail.tsx:73  [ArrayLiteralExpression] Blood group
+pages/staff/clinical/RecipientDetail.tsx:74  [ArrayLiteralExpression] Date of birth
+pages/staff/clinical/RecipientDetail.tsx:75  [ArrayLiteralExpression] Height / weight
+pages/staff/clinical/RecipientDetail.tsx:75  [tmpl ArrayLiteralExpression] {0} cm / {1} kg
+pages/staff/clinical/RecipientDetail.tsx:77  [ArrayLiteralExpression] Unacceptable antigens
+pages/staff/clinical/RecipientDetail.tsx:77  [ConditionalExpression] None
+pages/staff/clinical/RecipientDetail.tsx:79  [ArrayLiteralExpression] Dialysis since
+pages/staff/clinical/RecipientDetail.tsx:80  [ArrayLiteralExpression] Urgency
+pages/staff/clinical/RecipientDetail.tsx:80  [tmpl ConditionalExpression] Status {0}
+pages/staff/clinical/RecipientDetail.tsx:80  [BinaryExpression] Standard
+pages/staff/clinical/RecipientDetail.tsx:81  [ArrayLiteralExpression] Diabetes
+pages/staff/clinical/RecipientDetail.tsx:81  [ConditionalExpression] Yes
+pages/staff/clinical/RecipientDetail.tsx:81  [ConditionalExpression] No
+pages/staff/clinical/RecipientDetail.tsx:82  [ArrayLiteralExpression] Previous transplants
+pages/staff/clinical/RecipientDetail.tsx:83  [ArrayLiteralExpression] Prior living donor
+pages/staff/clinical/RecipientDetail.tsx:83  [ConditionalExpression] Yes (priority points)
+pages/staff/clinical/RecipientDetail.tsx:83  [ConditionalExpression] No
+pages/staff/clinical/RecipientDetail.tsx:84  [ArrayLiteralExpression] Notes
+pages/staff/clinical/RecipientDetail.tsx:92  [ArrayLiteralExpression] Mobile
+pages/staff/clinical/RecipientDetail.tsx:94  [ArrayLiteralExpression] District
+pages/staff/clinical/RecipientDetail.tsx:95  [ArrayLiteralExpression] Nationality
+pages/staff/clinical/RecipientDetail.tsx:96  [ArrayLiteralExpression] HCV+ donor organs
+pages/staff/clinical/RecipientDetail.tsx:96  [ConditionalExpression] Accepts
+pages/staff/clinical/RecipientDetail.tsx:96  [ConditionalExpression] Does not accept
+pages/staff/clinical/RecipientDetail.tsx:97  [ArrayLiteralExpression] HBsAg+ donor organs
+pages/staff/clinical/RecipientDetail.tsx:97  [ConditionalExpression] Accepts
+pages/staff/clinical/RecipientDetail.tsx:97  [ConditionalExpression] Does not accept
+pages/staff/clinical/RecipientDetail.tsx:98  [ArrayLiteralExpression] Registry data sharing
+pages/staff/clinical/RecipientDetail.tsx:98  [ConditionalExpression] Consented
+pages/staff/clinical/RecipientDetail.tsx:98  [ConditionalExpression] Not recorded
+pages/staff/clinical/RecipientDetail.tsx:99  [ArrayLiteralExpression] Patient portal
+pages/staff/clinical/RecipientDetail.tsx:99  [ConditionalExpression] Linked
+pages/staff/clinical/RecipientDetail.tsx:99  [ConditionalExpression] Not yet linked
+pages/staff/clinical/RecipientDetail.tsx:221  [run()] Patient record updated
+pages/staff/clinical/RecipientForm.tsx:51  [run()] Patient listed on the state waiting list
+pages/staff/clinical/RecipientForm.tsx:56  [ArrayLiteralExpression] Status 1 (most urgent)
+pages/staff/clinical/RecipientForm.tsx:56  [ArrayLiteralExpression] Status 2
+pages/staff/clinical/RecipientForm.tsx:56  [ArrayLiteralExpression] Status 3
+pages/staff/clinical/RecipientForm.tsx:57  [ArrayLiteralExpression] Status 1
+pages/staff/clinical/RecipientForm.tsx:57  [ArrayLiteralExpression] Status 2
+pages/staff/clinical/RecipientForm.tsx:58  [ArrayLiteralExpression] Emergency (perforation)
+pages/staff/clinical/shared.tsx:36  [BindingElement] Blood group
+pages/staff/clinical/shared.tsx:90  [ArrayLiteralExpression] Faith
+pages/staff/clinical/shared.tsx:91  [ArrayLiteralExpression] Counsellor
+pages/staff/clinical/shared.tsx:91  [ArrayLiteralExpression] Faith counsellor requested
+pages/staff/clinical/shared.tsx:92  [ArrayLiteralExpression] Body release
+pages/staff/clinical/shared.tsx:93  [ArrayLiteralExpression] Last rites
+pages/staff/clinical/shared.tsx:94  [ArrayLiteralExpression] Language
+pages/staff/clinical/shared.tsx:95  [ArrayLiteralExpression] Dietary
+pages/staff/clinical/shared.tsx:96  [ArrayLiteralExpression] Notes
+pages/staff/Dashboard.tsx:28  [text:] patient / family updates waiting for your approval
+pages/staff/Dashboard.tsx:29  [text:] actions waiting for a second person’s approval
+pages/staff/Dashboard.tsx:30  [text:] organs escalated to ROTTO / NOTTO
+pages/staff/Dashboard.tsx:31  [text:] open integrity / antitrafficking flags
+pages/staff/Dashboard.tsx:34  [text:] Authorisation Committee hearings awaiting a decision
+pages/staff/ops/Analytics.tsx:6  [M:] Male
+pages/staff/ops/Analytics.tsx:6  [F:] Female
+pages/staff/ops/Analytics.tsx:6  [O:] Other
+pages/staff/ops/Analytics.tsx:27  [tmpl JsxExpression] rotate(45 {0} {1})
+pages/staff/ops/Analytics.tsx:53  [ArrayLiteralExpression] Potential donors reported
+pages/staff/ops/Analytics.tsx:54  [ArrayLiteralExpression] Brainstem death certified
+pages/staff/ops/Analytics.tsx:55  [ArrayLiteralExpression] Family consented
+pages/staff/ops/Analytics.tsx:56  [ArrayLiteralExpression] At least one organ transplanted
+pages/staff/ops/Approvals.tsx:10  [ORGAN_DISCARD:] Irreversibly marks a donated organ as not usable.
+pages/staff/ops/Approvals.tsx:11  [ALLOCATION_OVERRIDE:] Allocates an organ outside the policy ranking (e.g. medical emergency).
+pages/staff/ops/Approvals.tsx:12  [POLICY_ACTIVATE:] Changes the allocation rules used for every organ in the state.
+pages/staff/ops/Approvals.tsx:13  [EXCHANGE_APPROVE:] Commits hospitals to simultaneous paired exchange surgeries.
+pages/staff/ops/Approvals.tsx:25  [ConditionalExpression] Approved and executed
+pages/staff/ops/Approvals.tsx:25  [ConditionalExpression] Rejected
+pages/staff/ops/Approvals.tsx:29  [run()] Request cancelled
+pages/staff/ops/Audit.tsx:59  [JSXText] &nbsp;
+pages/staff/ops/BreakGlass.tsx:22  [run()] Emergency access granted for 60 minutes
+pages/staff/ops/BreakGlass.tsx:26  [run()] Review recorded
+pages/staff/ops/Custody.tsx:10  [BinaryExpression] BarcodeDetector
+pages/staff/ops/Custody.tsx:62  [tmpl setErr()] Camera unavailable: {0}
+pages/staff/ops/Custody.tsx:170  [setGeoMsg()] Location not available on this device
+pages/staff/ops/Custody.tsx:171  [setGeoMsg()] Locating…
+pages/staff/ops/Custody.tsx:172  [setGeoMsg()] Location permission denied
+pages/staff/ops/Custody.tsx:180  [run()] Scan recorded
+pages/staff/ops/Custody.tsx:196  [tmpl ConditionalExpression] Outside safe range {0}–{1} °C — an alert will be raised
+pages/staff/ops/Custody.tsx:237  [run()] Organ sealed and labelled
+pages/staff/ops/Custody.tsx:270  [JSXText] &nbsp;
+pages/staff/ops/Custody.tsx:283  [run()] Device registered
+pages/staff/ops/Custody.tsx:297  [tmpl JsxExpression] curl -X POST {0}/api/custody/telemetry \
+  -H "Content-Type: application/json" \
+  -H "X-Device-Key: {1}" \
+  
+pages/staff/ops/Exchange.tsx:18  [run()] Matching complete
+pages/staff/ops/Flags.tsx:19  [run()] Flag resolved
+pages/staff/ops/Flags.tsx:26  [ArrayLiteralExpression] Open
+pages/staff/ops/Flags.tsx:26  [ArrayLiteralExpression] All
+pages/staff/ops/Hospitals.tsx:63  [tmpl run()] Hospital {0}d
+pages/staff/ops/Hospitals.tsx:85  [ArrayLiteralExpression] Valid until
+pages/staff/ops/Hospitals.tsx:86  [ArrayLiteralExpression] Address
+pages/staff/ops/Hospitals.tsx:86  [tmpl ArrayLiteralExpression] {0}, {1}, {2}
+pages/staff/ops/Hospitals.tsx:87  [ArrayLiteralExpression] Contact
+pages/staff/ops/Hospitals.tsx:87  [tmpl ArrayLiteralExpression] {0} · {1}
+pages/staff/ops/Hospitals.tsx:88  [ArrayLiteralExpression] Coordinates
+pages/staff/ops/Hospitals.tsx:89  [ArrayLiteralExpression] Transplant programmes
+pages/staff/ops/Hospitals.tsx:89  [BinaryExpression] None
+pages/staff/ops/Hospitals.tsx:90  [ArrayLiteralExpression] Retrieval centre
+pages/staff/ops/Hospitals.tsx:90  [ConditionalExpression] Yes
+pages/staff/ops/Hospitals.tsx:90  [ConditionalExpression] No
+pages/staff/ops/Hospitals.tsx:92  [ArrayLiteralExpression] HLA lab / helipad
+pages/staff/ops/Hospitals.tsx:92  [tmpl ArrayLiteralExpression] {0} / {1}
+pages/staff/ops/Hospitals.tsx:92  [ConditionalExpression] Yes
+pages/staff/ops/Hospitals.tsx:92  [ConditionalExpression] No
+pages/staff/ops/Hospitals.tsx:92  [ConditionalExpression] Yes
+pages/staff/ops/Hospitals.tsx:92  [ConditionalExpression] No
+pages/staff/ops/Hospitals.tsx:93  [ArrayLiteralExpression] Administrator (applicant)
+pages/staff/ops/Hospitals.tsx:93  [tmpl ConditionalExpression] {0} · {1}{2}
+pages/staff/ops/Letters.tsx:8  [en:] English
+pages/staff/ops/Letters.tsx:8  [hi:] Hindi
+pages/staff/ops/Letters.tsx:8  [ta:] Tamil
+pages/staff/ops/Letters.tsx:18  [ConditionalExpression] Letter approved
+pages/staff/ops/Letters.tsx:18  [ConditionalExpression] Letter returned
+pages/staff/ops/LivingDetail.tsx:33  [run()] Hearing scheduled; committee notified
+pages/staff/ops/LivingDetail.tsx:40  [run()] Transplant recorded
+pages/staff/ops/LivingDetail.tsx:41  [ConditionalExpression] Pair joined the exchange pool
+pages/staff/ops/LivingDetail.tsx:41  [ConditionalExpression] Pair left the exchange pool
+pages/staff/ops/LivingDetail.tsx:71  [ArrayLiteralExpression] Name
+pages/staff/ops/LivingDetail.tsx:72  [ArrayLiteralExpression] Age / sex
+pages/staff/ops/LivingDetail.tsx:72  [tmpl ArrayLiteralExpression] {0} y · {1}
+pages/staff/ops/LivingDetail.tsx:73  [ArrayLiteralExpression] Blood group
+pages/staff/ops/LivingDetail.tsx:75  [ArrayLiteralExpression] Weight
+pages/staff/ops/LivingDetail.tsx:76  [ArrayLiteralExpression] Nationality
+pages/staff/ops/LivingDetail.tsx:77  [ArrayLiteralExpression] Mobile
+pages/staff/ops/LivingDetail.tsx:78  [ArrayLiteralExpression] Clinical
+pages/staff/ops/LivingDetail.tsx:78  [BinaryExpression] Diabetes
+pages/staff/ops/LivingDetail.tsx:78  [BinaryExpression] Hypertension
+pages/staff/ops/LivingDetail.tsx:83  [ArrayLiteralExpression] Name
+pages/staff/ops/LivingDetail.tsx:84  [ArrayLiteralExpression] Registry ID
+pages/staff/ops/LivingDetail.tsx:85  [ArrayLiteralExpression] Age / sex
+pages/staff/ops/LivingDetail.tsx:85  [tmpl ArrayLiteralExpression] {0} y · {1}
+pages/staff/ops/LivingDetail.tsx:86  [ArrayLiteralExpression] Blood group
+pages/staff/ops/LivingDetail.tsx:88  [ArrayLiteralExpression] Unacceptable antigens
+pages/staff/ops/LivingDetail.tsx:88  [BinaryExpression] None
+pages/staff/ops/LivingDetail.tsx:90  [ArrayLiteralExpression] Nationality
+pages/staff/ops/LivingDetail.tsx:96  [ArrayLiteralExpression] Virtual crossmatch
+pages/staff/ops/LivingDetail.tsx:97  [ArrayLiteralExpression] HLA mismatches (A-B-DR)
+pages/staff/ops/LivingDetail.tsx:98  [ArrayLiteralExpression] Overall
+pages/staff/ops/LivingDetail.tsx:98  [ConditionalExpression] Directly compatible pair
+pages/staff/ops/LivingDetail.tsx:98  [ConditionalExpression] Incompatible — eligible for paired exchange once approved
+pages/staff/ops/LivingDetail.tsx:99  [ArrayLiteralExpression] AI: P(graft functioning at 1 year)
+pages/staff/ops/LivingDetail.tsx:182  [run()] Decision recorded
+pages/staff/ops/LivingNew.tsx:50  [run()] Pair registered
+pages/staff/ops/LivingNew.tsx:62  [ArrayLiteralExpression] Relationship category
+pages/staff/ops/LivingNew.tsx:64  [ArrayLiteralExpression] Virtual crossmatch
+pages/staff/ops/LivingNew.tsx:65  [ArrayLiteralExpression] HLA mismatches (A-B-DR)
+pages/staff/ops/LivingNew.tsx:66  [ArrayLiteralExpression] Overall
+pages/staff/ops/LivingNew.tsx:66  [ConditionalExpression] Directly compatible
+pages/staff/ops/LivingNew.tsx:66  [ConditionalExpression] Incompatible — may join the paired exchange pool after approval
+pages/staff/ops/LogisticsBoard.tsx:12  [ROAD:] Road ambulance
+pages/staff/ops/LogisticsBoard.tsx:12  [GREEN_CORRIDOR:] Green corridor
+pages/staff/ops/LogisticsBoard.tsx:12  [AIR:] Air ambulance / flight
+pages/staff/ops/LogisticsBoard.tsx:12  [RAIL:] Rail
+pages/staff/ops/LogisticsBoard.tsx:101  [run()] Transport planned
+pages/staff/ops/LogisticsBoard.tsx:162  [run()] Transport updated
+pages/staff/ops/Policy.tsx:10  [ArrayLiteralExpression] Waiting time — points per year
+pages/staff/ops/Policy.tsx:10  [ArrayLiteralExpression] From dialysis start or listing date
+pages/staff/ops/Policy.tsx:11  [ArrayLiteralExpression] Waiting time — maximum points
+pages/staff/ops/Policy.tsx:12  [ArrayLiteralExpression] HLA match — maximum points
+pages/staff/ops/Policy.tsx:12  [ArrayLiteralExpression] Scaled by A + B + 2×DR mismatches
+pages/staff/ops/Policy.tsx:13  [ArrayLiteralExpression] Sensitised (cPRA ≥ 80%)
+pages/staff/ops/Policy.tsx:14  [ArrayLiteralExpression] Highly sensitised (cPRA ≥ 95%)
+pages/staff/ops/Policy.tsx:15  [ArrayLiteralExpression] Paediatric recipient (< 18)
+pages/staff/ops/Policy.tsx:16  [ArrayLiteralExpression] Donor–recipient age match
+pages/staff/ops/Policy.tsx:16  [ArrayLiteralExpression] Older-to-older / younger to younger
+pages/staff/ops/Policy.tsx:17  [ArrayLiteralExpression] MELD multiplier (liver)
+pages/staff/ops/Policy.tsx:17  [ArrayLiteralExpression] Points = MELD × factor
+pages/staff/ops/Policy.tsx:19  [ArrayLiteralExpression] Same hospital (shorter ischaemia)
+pages/staff/ops/Policy.tsx:20  [ArrayLiteralExpression] Same district
+pages/staff/ops/Policy.tsx:21  [ArrayLiteralExpression] Recipient is a prior living donor
+pages/staff/ops/Policy.tsx:22  [ArrayLiteralExpression] AI predicted graft survival — weight
+pages/staff/ops/Policy.tsx:22  [ArrayLiteralExpression] Points = weight × probability (0–20). Set 0 to disable.
+pages/staff/ops/Policy.tsx:47  [run()] Draft saved — awaiting second officer
+pages/staff/ops/Policy.tsx:111  [prompt()] Urgency status code (e.g. 1, 2, SUPER_URGENT)
+pages/staff/ops/ProfileRequests.tsx:32  [ArrayLiteralExpression] Waiting for a decision
+pages/staff/ops/ProfileRequests.tsx:32  [ArrayLiteralExpression] All requests
+pages/staff/ops/ProfileRequests.tsx:70  [ConditionalExpression] Change applied and the person notified
+pages/staff/ops/ProfileRequests.tsx:70  [ConditionalExpression] Request rejected and the person notified
+pages/staff/ops/Settings.tsx:31  [ArrayLiteralExpression] Name
+pages/staff/ops/Settings.tsx:33  [ArrayLiteralExpression] Mobile
+pages/staff/ops/Settings.tsx:34  [ArrayLiteralExpression] Organisation
+pages/staff/ops/Settings.tsx:35  [ArrayLiteralExpression] Designation
+pages/staff/ops/Settings.tsx:36  [ArrayLiteralExpression] Roles
+pages/staff/ops/Settings.tsx:61  [run()] Multifactor authentication enabled
+pages/staff/ops/Settings.tsx:97  [run()] Password changed — other sessions signed out
+pages/staff/ops/Settings.tsx:104  [ConditionalExpression] Not strong enough yet
+pages/staff/ops/Settings.tsx:107  [ConditionalExpression] Passwords do not match
+pages/staff/ops/Settings.tsx:121  [run()] Language saved
+pages/staff/ops/Settings.tsx:131  [JSXText] தமிழ் (Tamil)
+pages/staff/ops/Settings.tsx:150  [run()] Session signed out
+pages/staff/ops/Settings.tsx:161  [BinaryExpression] Unknown device
+pages/staff/ops/Team.tsx:44  [run()] Invitation created
+pages/staff/ops/Team.tsx:131  [patch()] Roles updated
+pages/staff/ops/Team.tsx:137  [patch()] Account disabled
+pages/staff/ops/Team.tsx:137  [patch()] Account reenabled
+pages/staff/ops/Team.tsx:138  [patch()] MFA reset — user must enrol again
+pages/staff/StaffProfile.tsx:26  [run()] Request sent for approval
+pages/staff/StaffProfile.tsx:33  [run()] Code sent
+pages/staff/StaffProfile.tsx:60  [ConditionalExpression] Your hospital administrator
+pages/staff/StaffProfile.tsx:60  [ConditionalExpression] The State authority (SOTTO)
+pages/staff/StaffProfile.tsx:91  [row()] Name
+pages/staff/StaffProfile.tsx:92  [row()] Work email
+pages/staff/StaffProfile.tsx:93  [row()] Mobile
+pages/staff/StaffProfile.tsx:94  [row()] Designation
+pages/staff/StaffProfile.tsx:112  [run()] Preferences saved
+pages/staff/StaffProfile.tsx:129  [run()] Request cancelled
+pages/staff/Updates.tsx:10  [RECIPIENT:] Patient
+pages/staff/Updates.tsx:10  [LIVING_DONOR:] Living donor
+pages/staff/Updates.tsx:10  [DONOR_FAMILY:] Donor family
+pages/staff/Updates.tsx:14  [label:] Monthly antibody test due
+pages/staff/Updates.tsx:14  [title:] Your monthly antibody (PRA) test is due
+pages/staff/Updates.tsx:14  [body:] Please give a blood sample at the transplant lab this week so your record stays current. Up-to-date results ar
+pages/staff/Updates.tsx:15  [label:] Please call us
+pages/staff/Updates.tsx:15  [title:] Please call your transplant coordinator
+pages/staff/Updates.tsx:15  [body:] Your transplant team needs to speak with you today. Please call the coordinator as soon as possible.
+pages/staff/Updates.tsx:16  [label:] Committee hearing scheduled
+pages/staff/Updates.tsx:16  [title:] Your Authorisation Committee hearing
+pages/staff/Updates.tsx:16  [body:] Your hearing has been scheduled. Please bring original identity and relationship documents. You will be interv
+pages/staff/Updates.tsx:17  [label:] Thank you to the family
+pages/staff/Updates.tsx:17  [title:] Thank you from the transplant team
+pages/staff/Updates.tsx:17  [body:] Your family’s decision is being honoured with the utmost care. We will let you know, with your permission, whe
+pages/staff/Updates.tsx:54  [run()] Published to the citizen
+pages/staff/Updates.tsx:56  [run()] Discarded
+pages/staff/Updates.tsx:118  [run()] Published
+pages/staff/Updates.tsx:137  [run()] Published

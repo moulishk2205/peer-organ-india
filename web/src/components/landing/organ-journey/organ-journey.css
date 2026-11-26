@@ -1,0 +1,122 @@
+/* Organ journey: the landing page opening. Pinned stage, planes from back to front:
+   lamp glows, outlined organ names, the organ canvas, then real text. */
+
+.oj {
+  position: relative;
+  --oj-unit: 0.7;
+  height: calc(100vh * (1 + var(--oj-total) * var(--oj-unit)));
+  height: calc(100svh * (1 + var(--oj-total) * var(--oj-unit)));
+}
+.oj-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--lp-bg);
+  isolation: isolate;
+}
+.oj-glows, .oj-words, .oj-canvas, .oj-copy { position: absolute; inset: 0; }
+.oj-glows { z-index: 0; }
+.oj-words { z-index: 1; }
+.oj-canvas { z-index: 2; width: 100%; height: 100%; display: block; }
+.oj-copy { z-index: 3; pointer-events: none; }
+
+.oj-glow { position: absolute; left: 0; top: 0; border-radius: 50%; opacity: 0; will-change: transform, opacity; }
+.g-heart { opacity: 1; background: radial-gradient(closest-side, rgba(255, 88, 60, 0.32), rgba(255, 88, 60, 0.11) 48%, transparent 74%); }
+.g-kidney { background: radial-gradient(closest-side, rgba(226, 108, 132, 0.27), rgba(226, 108, 132, 0.09) 50%, transparent 74%); }
+.g-liver-a, .g-liver-b { background: radial-gradient(closest-side, rgba(236, 132, 66, 0.25), rgba(236, 132, 66, 0.08) 50%, transparent 74%); }
+.g-lungs { background: radial-gradient(closest-side, rgba(255, 152, 162, 0.23), rgba(255, 152, 162, 0.08) 50%, transparent 74%); }
+.g-finale { background: radial-gradient(closest-side, rgba(25, 195, 163, 0.17), rgba(25, 195, 163, 0.05) 52%, transparent 76%); }
+
+.oj-word {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  font: 700 clamp(96px, 12.5vw, 200px) / 0.8 var(--font);
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.13);
+  will-change: transform, opacity;
+  user-select: none;
+}
+
+/* ---------------------------------------------------------------- copy */
+.oj .accent, .oj-still .accent { color: var(--lp-accent); }
+.oj .muted, .oj-still .muted { color: var(--lp-muted); }
+.oj-copy > * { position: absolute; will-change: transform, opacity; }
+.oj-ch { opacity: 0; pointer-events: none; }
+.oj-hero, .oj-ch.lead, .oj-ch.trail {
+  top: 50%;
+  translate: 0 -50%;
+  width: min(540px, 42vw);
+}
+.oj-hero, .oj-ch.lead { left: max(24px, calc((100% - 1152px) / 2 + 24px)); }
+.oj-ch.trail { right: max(24px, calc((100% - 1152px) / 2 + 24px)); }
+.oj-hero { display: flex; flex-direction: column; gap: 20px; pointer-events: auto; }
+.oj-finale { left: 50%; translate: -50% 0; top: 60%; width: min(920px, calc(100% - 48px)); text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+
+.oj-h1 { margin: 0; font-size: clamp(40px, 4.4vw, 60px); line-height: 1.02; font-weight: 600; letter-spacing: -0.025em; color: var(--lp-text); }
+.oj-sub { margin: 0; font-size: 18px; line-height: 28px; font-weight: 500; color: var(--lp-muted); }
+.oj-hero .hero2-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.oj-proof { display: flex; align-items: center; gap: 8px; color: var(--lp-muted); margin: 0; }
+
+.oj-kicker { margin: 0; color: var(--lp-accent); }
+.oj-h2 { margin: 8px 0 16px; font-size: clamp(34px, 3.9vw, 54px); line-height: 1.02; font-weight: 600; letter-spacing: -0.025em; color: var(--lp-text); }
+.oj-ch[data-ch='heart'] .oj-h2 { font-size: clamp(64px, 8.4vw, 124px); line-height: 0.92; letter-spacing: -0.04em; }
+.oj-h2.big { font-size: clamp(38px, 4.8vw, 72px); margin: 0; }
+.oj-finale .oj-body { max-width: 40em; }
+.oj-body { margin: 0; font-size: 18px; line-height: 28px; color: #d9d9d9; max-width: 34em; }
+.oj-note { margin: 12px 0 0; font-size: 14px; line-height: 20px; color: var(--lp-muted); max-width: 40em; }
+.oj-live { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 20px 0 0; color: var(--lp-muted); }
+.oj-live .mono { color: var(--lp-text); }
+.oj-dot { width: 8px; height: 8px; border-radius: 9999px; background: var(--lp-accent); flex: none; animation: oj-pulse 2.2s ease-in-out infinite; }
+@keyframes oj-pulse { 50% { opacity: 0.35; } }
+.oj-finale-row { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 8px; }
+
+/* ---------------------------------------------------------------- phones and portrait screens */
+@media (max-width: 819px), (max-aspect-ratio: 19/20) {
+  .oj-hero, .oj-ch.lead, .oj-ch.trail, .oj-finale {
+    left: 16px;
+    right: 16px;
+    width: auto;
+    top: auto;
+    /* clear the floating assistant button */
+    bottom: calc(84px + env(safe-area-inset-bottom));
+    translate: none;
+  }
+  .oj-finale { text-align: center; }
+  .oj-hero { gap: 14px; }
+  .oj-h1 { font-size: clamp(30px, 8.4vw, 44px); line-height: 1.06; }
+  .oj-sub { font-size: 16px; line-height: 24px; }
+  .oj-h2 { font-size: clamp(28px, 7.6vw, 40px); margin: 6px 0 12px; }
+  .oj-ch[data-ch='heart'] .oj-h2 { font-size: clamp(52px, 15vw, 88px); }
+  .oj-h2.big { font-size: clamp(34px, 9vw, 52px); }
+  .oj-body { font-size: 16px; line-height: 24px; }
+  .oj-word { font-size: clamp(72px, 24vw, 160px); }
+}
+@media (max-width: 380px), (max-height: 700px) and (max-aspect-ratio: 19/20) {
+  .oj-hero .oj-proof { display: none; }
+  .oj-note { display: none; }
+}
+
+/* ---------------------------------------------------------------- reduced motion: a still sequence */
+.oj-still { max-width: 1152px; margin: 0 auto; padding: 0 24px; }
+.oj-still img { display: block; width: 100%; height: auto; }
+.oj-still-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 48px; align-items: center; padding: 48px 0 16px; }
+.oj-still-hero .oj-hero { display: flex; flex-direction: column; gap: 20px; }
+.oj-still-ch { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 48px; align-items: center; padding-top: 64px; }
+.oj-still-ch.trail { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); }
+.oj-still-ch.trail img { order: 2; }
+.oj-still-finale { padding-top: 64px; display: flex; flex-direction: column; gap: 24px; }
+.oj-still-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.oj-still .oj-finale { opacity: 1; pointer-events: auto; position: static; translate: none; width: auto; margin: 0 auto; max-width: 760px; }
+@media (max-width: 819px) {
+  .oj-still-hero, .oj-still-ch { grid-template-columns: 1fr; gap: 24px; }
+  .oj-still-hero img, .oj-still-ch img { max-width: 260px; margin: 0 auto; order: -1; }
+  .oj-still-ch.trail img { order: -1; }
+  .oj-still-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

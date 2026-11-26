@@ -1,0 +1,19 @@
+node_modules/
+dist/
+data/
+server/data/
+.env
+*.log
+ml/.venv/
+ml/__pycache__/
+web/dist/
+coverage/
+server/data-test/
+server.log
+e2e/.data/
+playwright-report/
+test-results/
+
+# Scroll Craft working files (model weights and regenerable upscales)
+scrollcraft/builds/*/models/
+scrollcraft/builds/*/source-4x/

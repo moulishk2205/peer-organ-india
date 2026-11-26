@@ -1,0 +1,79 @@
+components/AiAssist.tsx:71  […] Fill from ICU notes
+components/AiAssist.tsx:209  […] 7 day red cell forecast
+components/brand.tsx:101  […] In transit
+components/Documents.tsx:84  […] · […] KB · […]…
+components/ESign.tsx:43  […] I have read the form and confirm it is correct.
+components/ESign.tsx:122  […] Waiting for your signature
+components/landing/organ-journey/OrganJourney.tsx:70  For transplant hospitals in […]
+components/landing/organ-journey/OrganJourney.tsx:74  Apply to join the network […]
+components/PublicLayout.tsx:49  […]Peer Organ India
+components/PublicLayout.tsx:82  […]Peer Organ India
+components/StaffLayout.tsx:105  […]Security and settings
+components/StaffLayout.tsx:125  […] Demo data
+pages/blood/BloodCitizen.tsx:46  […] Alert me when my blood group is urgently needed nearby
+pages/blood/BloodCitizen.tsx:47  […] Also add me to the stem cell (bone marrow) donor registry
+pages/blood/BloodCitizen.tsx:48  […] I consent to licensed blood centres contacting me about donation (DPDP Act 2023).
+pages/blood/BloodCitizen.tsx:71  […] […] · […] […] given to patients[…]
+pages/blood/BloodOps.tsx:98  […] Kept in a validated transport box at the right temperature
+pages/blood/BloodOps.tsx:99  […] Seal and ports intact, bag not entered
+pages/blood/BloodOps.tsx:143  […] The patient had a reaction
+pages/blood/BloodOps.tsx:420  […] Also needs irradiated blood (for example before a stem cell transplant)
+pages/blood/BloodOps.tsx:469  […] Collection and issue stop automatically if it lapses. Renewal is recorded by the State authority.
+pages/blood/BloodPublic.tsx:78  […] Become a blood donor
+pages/blood/BloodStaff.tsx:99  Low red cell stock: […]. Consider an appeal or a camp.
+pages/blood/BloodStaff.tsx:383  […] Patient group confirmed on a current sample (otherwise O negative only)
+pages/blood/BloodStaff.tsx:419  […] Irradiated (stem cell or bone marrow transplant, intrauterine transfusion, blood from a relative)
+pages/blood/BloodStaff.tsx:420  […] Leukoreduced (regular transfusions, previous febrile reactions, transplant candidates)
+pages/citizen/CitizenHome.tsx:83  […] Please arrange a counsellor of my faith for my family
+pages/citizen/CitizenHome.tsx:110  […] ABHA number
+pages/citizen/CitizenHome.tsx:117  […] I consent to eKYC verification for the purpose of organ donation registration (DPDP Act, 2023).
+pages/citizen/CitizenHome.tsx:384  […] Identity verified
+pages/citizen/CitizenHome.tsx:385  […] Verify your identity
+pages/citizen/Impact.tsx:102  […] people are still waiting. Telling your family that you want to donate is the single most helpful thing you
+pages/citizen/ProfileTab.tsx:63  […] I consent to Aadhaar e-KYC for organ and blood donation records (DPDP Act 2023).
+pages/citizen/ProfileTab.tsx:89  […] Request change
+pages/citizen/ProfileTab.tsx:111  […] Verified identity
+pages/citizen/ProfileTab.tsx:140  […] Send me SMS for updates, appeals and reminders
+pages/public/HospitalApply.tsx:75  […] Retrieval centre
+pages/public/HospitalApply.tsx:76  […] HLA laboratory
+pages/public/Landing.tsx:230  Apply to join the network […]
+pages/public/SignPage.tsx:117  […] Sign the consent form
+pages/public/Transparency.tsx:45  The allocation policy is public and versioned[…]. Only medical and logistical factors are used. The engine has
+pages/staff/clinical/CaseDetail.tsx:169  Yes · police clearance […]
+pages/staff/clinical/CaseOrgans.tsx:171  · Green corridor […]
+pages/staff/clinical/CaseOrgans.tsx:172  Live board […]
+pages/staff/clinical/CompatChecker.tsx:88  […] HCV positive
+pages/staff/clinical/NewCase.tsx:75  […] Medicolegal case (MLC) — police clearance will be required before retrieval
+pages/staff/clinical/OfferDetail.tsx:189  Accepting withdraws parallel offers to other centres and notifies the donor hospital to plan retrieval and tra
+pages/staff/clinical/RecipientDetail.tsx:191  […] Graft functioning
+pages/staff/clinical/RecipientDetail.tsx:192  […] Patient alive
+pages/staff/clinical/RecipientDetail.tsx:250  […] Accepts HCV+ donor organs
+pages/staff/clinical/RecipientDetail.tsx:251  […] Accepts HBsAg+ donor organs
+pages/staff/clinical/RecipientForm.tsx:97  […] Previously a living organ donor
+pages/staff/clinical/RecipientForm.tsx:108  […] Super urgent (acute liver failure)
+pages/staff/clinical/RecipientForm.tsx:137  […] Willing to accept organs from HCV-positive donors (after counselling)
+pages/staff/clinical/RecipientForm.tsx:138  […] Willing to accept organs from HBsAg-positive donors (after counselling)
+pages/staff/clinical/RecipientForm.tsx:139  […] Consents to sharing clinical data with the State registry (DPDP Act)
+pages/staff/clinical/shared.tsx:78  […] Arrange a faith counsellor
+pages/staff/Dashboard.tsx:75  Good […], […]
+pages/staff/Dashboard.tsx:89  […]Nothing urgent waiting for you. New offers, alerts and approvals will appear here instantly.
+pages/staff/ops/Analytics.tsx:33  […]Transplants (deceased + living)
+pages/staff/ops/Analytics.tsx:35  […]Organs not used
+pages/staff/ops/Custody.tsx:198  […] Tamper seal intact
+pages/staff/ops/Exchange.tsx:35  No pairs […]in the pool.
+pages/staff/ops/LivingDetail.tsx:62  […] […]. HIGH flags block committee approval until the SOTTO resolves them.
+pages/staff/ops/Policy.tsx:61  […] AI graft survival score enabled
+pages/staff/ops/Policy.tsx:67  […] Allocation enabled
+pages/staff/ops/Policy.tsx:76  […] Require negative virtual crossmatch
+pages/staff/ops/Policy.tsx:77  […] Require physical crossmatch before transplant
+pages/staff/ops/Policy.tsx:80  […] Size-match filter (donor/recipient weight)
+pages/staff/ops/ProfileRequests.tsx:67  […] Check the change against a supporting document (for example a gazette notification or the Aadhaar record) 
+pages/staff/ops/Settings.tsx:75  Or enter this key manually: […]
+pages/staff/StaffProfile.tsx:68  […] Request change
+pages/staff/StaffProfile.tsx:82  […] 2-step verification on
+pages/staff/StaffProfile.tsx:87  […] Professional identity
+pages/staff/StaffProfile.tsx:94  […] Verified with the Healthcare Professionals Registry
+pages/staff/StaffProfile.tsx:98  […] Organisation and access
+pages/staff/StaffProfile.tsx:101  […] Assigned by your administrator
+pages/staff/StaffProfile.tsx:109  […] SMS for urgent alerts (organ offers, viability warnings, forms to sign)
+pages/staff/Updates.tsx:56  Triggered by: […] · […]

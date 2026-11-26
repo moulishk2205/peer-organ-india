@@ -1,0 +1,5 @@
+0	"On this demo network: {0} waiting for a heart, {1} transplanted."
+1	"On this demo network: {0} waiting for a kidney, {1} transplanted."
+2	"On this demo network: {0} waiting for a liver, {1} transplanted."
+3	"On this demo network: {0} waiting for lungs, {1} transplanted."
+4	"fewer than 5"

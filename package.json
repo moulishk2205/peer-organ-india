@@ -1,0 +1,31 @@
+{
+  "name": "peer-organ-india",
+  "version": "1.0.0",
+  "private": true,
+  "description": "State-wide organ donation, allocation and transplant coordination platform (THOTA / NOTTO aligned).",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm run build -w web && npm run dev -w server",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web && npm run build -w server",
+    "start": "npm run start -w server",
+    "seed": "npm run seed -w server",
+    "test": "npm run test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
+    "test:server": "npm run test -w server",
+    "test:web": "npm run test -w web",
+    "test:e2e": "playwright test -c e2e/playwright.config.ts",
+    "test:all": "npm run test:server && npm run test:web && npm run test:e2e"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "^1.65.0"
+  }
+}

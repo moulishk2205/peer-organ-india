@@ -1,0 +1,23 @@
+/* Blood module (public and citizen). Spacing tokens and flat colours per the design skill. */
+.blood-card { border: 1px solid var(--lp-line, #272727); background: var(--lp-surface, #181818); border-radius: 16px; padding: 24px; }
+.blood-card .form-grid { margin: 8px 0; }
+.quiz { border: 1px solid var(--lp-line, #272727); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; margin: 0; }
+.quiz legend { padding: 0 8px; }
+.result { display: flex; gap: 12px; align-items: flex-start; border-radius: 12px; padding: 16px; border: 1px solid; }
+.result.yes { border-color: rgba(25, 195, 163, 0.5); color: #19c3a3; }
+.result.no { border-color: rgba(255, 107, 94, 0.5); color: #ff6b5e; }
+.result ul { color: #d4d4d4; margin: 8px 0 0; padding-left: 16px; }
+.table-scroll { position: relative; overflow-x: auto; border: 1px solid var(--lp-line, #272727); border-radius: 16px; }
+.avail { width: 100%; border-collapse: collapse; min-width: 720px; }
+.avail th, .avail td { padding: 12px; border-bottom: 1px solid var(--lp-line, #272727); text-align: center; }
+.avail thead th { font: 600 14px/20px var(--font); color: var(--lp-muted, #a3a3a3); background: #000; }
+.avail tbody th { text-align: left; font-weight: 400; }
+.avail tr:last-child th, .avail tr:last-child td { border-bottom: none; }
+.band { font: 500 16px/24px 'Geist Mono', monospace; }
+.band.AVAILABLE { color: #19c3a3; }
+.band.LOW { color: #f5b544; }
+.band.OUT { color: #6b6b6b; }
+.camps { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.blood-drop { color: #ff6b5e; }
+.donor-blood-card { border-radius: 16px; padding: 24px; border: 1px solid rgba(255, 107, 94, 0.4); background: #131209; display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+.donor-blood-card .big { font: 600 48px/48px 'Geist Mono', monospace; color: #ff6b5e; }
